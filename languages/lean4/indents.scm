@@ -18,6 +18,6 @@
   (by)
   (do_block)
   (anon_ctor)
-  (list_lit)
-  (paren)
+  ; (list_lit)
+  ; (paren)
 ] @indent
